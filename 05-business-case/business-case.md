@@ -22,4 +22,4 @@
 
 ## 4. The kill criterion
 
-> If Number of High Engaged users doing at least one session in every week has not reached Threshold: At least 7500 extra users. Deadline: End of Q2 2027 by End Q3 2027, I stop Rock1 and divert funding and resources into Rock 2 & 3.
+> If Number of high-engagement users doing at least one session in every week from day 90 to day 180 has not reached At least 7500 extra users by End of Q2 2027, I stop Rock1 and divert remaining funding ($200k) and resources into Rock 2 & 3.
